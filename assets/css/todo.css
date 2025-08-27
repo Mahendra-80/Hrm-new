@@ -1,0 +1,235 @@
+/* start to do css  */
+.toDoCards {
+  display: flex;
+  align-items: start;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.toDoCards .toDoCard {
+  background: #F4E3F6;
+  max-width: calc(25% - 10px);
+  width: 100%;
+  border-radius: 20px;
+}
+
+.toDoCards .toDoCard:nth-child(4n-2) {
+  background: rgba(255, 248, 228, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-1) {
+  background: rgba(240, 237, 254, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-0) {
+  background: rgba(228, 243, 253, 1);
+}
+
+.todoHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(218, 108, 234, 0.2);
+  padding: 10px;
+  border-radius: 20px 20px 0 0;
+}
+
+.toDoCards .toDoCard:nth-child(4n-2) .todoHeader {
+  background: rgba(255, 187, 55, .2);
+}
+
+.toDoCards .toDoCard:nth-child(4n-1) .todoHeader {
+  background: rgba(137, 112, 255, .2);
+}
+
+.toDoCards .toDoCard:nth-child(4n-0) .todoHeader {
+  background: rgba(48, 172, 255, .2);
+}
+
+.toDoCards .toDoCard:nth-child(4n-2) .todoHeader p {
+  color: rgba(255, 187, 55, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-1) .todoHeader p {
+  color: rgba(137, 112, 255, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-0) .todoHeader p {
+  color: rgba(48, 172, 255, 1);
+}
+
+.todoHeader p {
+  margin-bottom: 0;
+  color: #DA6CEA;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+}
+
+.todoHeader button {
+  border: 1px solid rgba(48, 172, 255, 1);
+  color: rgba(48, 172, 255, 1);
+  background-color: #F2F1F4;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 18px;
+}
+
+.todoHeader button:nth-child(2) {
+  border-color: rgba(90, 178, 49, 1);
+  color: rgba(90, 178, 49, 1);
+}
+
+.todoHeader button:nth-child(3) {
+  border-color: rgba(232, 75, 81, 1);
+  color: rgba(232, 75, 81, 1);
+}
+
+.toDoDescription {
+  padding: 20px;
+}
+
+.toDoBottom span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: rgba(164, 164, 164, 1);
+}
+
+.toDoBottom button {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(218, 108, 234, 1);
+  border: 0;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.toDoCards .toDoCard:nth-child(4n-2) .toDoBottom button {
+  background: rgba(255, 187, 55, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-1) .toDoBottom button {
+  background: rgba(137, 112, 255, 1);
+}
+
+.toDoCards .toDoCard:nth-child(4n-0) .toDoBottom button {
+  background: rgba(48, 172, 255, 1);
+}
+
+.toDoEditModal .modal-dialog .modal-content {
+  border-radius: 30px;
+}
+
+.toDoEditModal h1 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  color: rgba(13, 14, 15, 1);
+}
+
+.toDoEditModal .btn-closee {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(164, 164, 164, 1);
+  color: rgba(164, 164, 164, 1);
+  font-size: 20px;
+  background-color: transparent;
+}
+
+.toDoEditModal label span {
+  height: 16px;
+  margin-left: 5px;
+  color: rgba(232, 75, 81, 1);
+}
+
+.modalButton {
+  gap: 15px;
+}
+
+.modalButton button {
+  flex-grow: 1;
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  color: rgba(13, 14, 15, 1);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  padding: 13px;
+  border-radius: 20px;
+}
+
+.modalButton button:hover {
+  border: 1px solid rgba(233, 233, 233, 1);
+  background-color: transparent;
+  color: rgba(13, 14, 15, 1);
+}
+
+.modalButton button:last-child {
+  background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%);
+  color: #fff;
+  border: 0;
+}
+
+.AddToDo {
+  padding: 13px 20px;
+  border-radius: 30px;
+  transition: all ease-in-out .3s;
+  background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%) !important;
+  color: #fff !important;
+}
+
+.AddToDo:hover {
+  transform: scale(1.02);
+}
+
+.AddToDo i {
+  font-size: 20px;
+}
+
+@media (min-width: 576px) {
+  .toDoEditModal .modal-dialog {
+    max-width: 517px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+/* start to do css  */
+/* todo css */
+@media(max-width:1399px){
+  .todoHeader p {
+    font-size: 16px;
+}
+.todoHeader button {
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+}
+
+}
+@media(max-width:1199px){
+  .toDoCards .toDoCard{
+    max-width: calc(50% - 10px);
+  }
+
+}
+@media(max-width:767px){
+  .toDoDescription p{
+    font-size: 14px;
+  }
+}
+@media(max-width:575px){
+  .toDoCards .toDoCard {
+    max-width: 100%;
+}
+}
+/* todo css */

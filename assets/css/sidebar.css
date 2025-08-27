@@ -1,0 +1,56 @@
+/* start sidebar css */
+.brand_logo {
+    text-align: center;
+  }
+  
+  .brand_logo img {
+    width: 200px;
+    margin: auto;
+  }
+  
+  .menu_bar ul .nav-item-main {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    border-radius: 50px;
+  }
+  
+  .menu_bar ul svg {
+    margin-right: 5px;
+  }
+  
+  .menu_bar ul .nav-item-main a {
+    display: flex;
+    align-items: center;
+  
+  }
+  
+  .menu_bar ul .nav-item-main a span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .menu_bar ul .nav-item-main a span i.fa-arrow-right {
+    display: none;
+  }
+  
+  .menu_bar ul .nav-item-main.active a span i.fa-arrow-right {
+    display: inline-block;
+  }
+  
+  .menu_bar ul .nav-item-main.active {
+    background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%);
+  
+  }
+  
+  .menu_bar ul .nav-item-main.active a {
+    color: #fff;
+  }
+  
+  .menu_bar ul .nav-item-main.active a svg path {
+    fill: #fff !important;
+  }
+  
+  /* start sidebar css */

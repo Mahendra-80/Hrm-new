@@ -1,0 +1,245 @@
+/* Leave WFH early out lack time card css */
+.wfh_card {
+    background: rgba(233, 248, 237, 1);
+    padding: 10px;
+    border-radius: 30px;
+    border: 0;
+    height: 100%;
+  }
+  
+  .early_late_card {
+    background: rgba(240, 237, 254, 1);
+    padding: 10px;
+    border-radius: 30px;
+    border: 0;
+    height: 100%;
+  }
+  
+  .lackTime_card {
+    background: rgba(255, 248, 228, 1);
+    padding: 10px;
+    border-radius: 30px;
+    border: 0;
+    height: 100%;
+  }
+  
+  .leave_card {
+    background: rgba(228, 243, 253, 1);
+    padding: 10px;
+    border-radius: 30px;
+    border: 0;
+    height: 100%;
+  }
+  
+  .report_stats li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .report_stats {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .report_stats li span:last-child {
+    width: 40px;
+    height: 26px;
+    border-radius: 20px;
+    background: rgba(90, 178, 49, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(90, 178, 49, 1);
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+  }
+  
+  .early_late_card .report_stats li span:last-child {
+    background: rgba(137, 112, 255, 0.2);
+    color: rgba(137, 112, 255, 1);
+  }
+  
+  .lackTime_card .report_stats li span:last-child {
+    background: rgba(255, 187, 55, 0.2);
+    color: rgba(255, 187, 55, 1);
+    width: 95px;
+  }
+  
+  .leave_card .report_stats li span:last-child {
+    color: rgba(48, 172, 255, 1);
+    background: rgba(48, 172, 255, 0.2);
+  }
+  
+  .applyBtn {
+    color: rgba(90, 178, 49, 1);
+  }
+  
+  .early_late_card .applyBtn {
+    color: rgba(137, 112, 255, 1);
+  }
+  
+  .lackTime_card .applyBtn {
+    color: rgba(255, 187, 55, 1);
+  }
+  
+  .leave_card .applyBtn {
+    color: rgba(48, 172, 255, 1);
+  }
+  
+  .emprofile h4 {
+    margin-bottom: 0;
+  }
+  
+  .employeeInfoTable {
+    border: 1px solid #E9E9E9;
+    border-radius: 30px;
+  }
+  
+  .employeeInfoTable table {
+    margin-bottom: 0;
+  }
+  
+  .empInfo tbody tr:last-child,
+  .empInfo tbody tr:last-child td {
+    border: 0;
+  }
+  
+  .empInfo tbody tr td:nth-child(3) span,
+  .persent {
+    color: #5AB231;
+    background: #5AB23133;
+    padding: 8px 13px;
+    border-radius: 20px;
+  }
+  
+  .empInfo tbody tr td:last-child span.early,
+  .empInfo tbody tr td:nth-child(3) span.WFH {
+    color: #1081E9;
+    background: #1081E933;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .empInfo tbody tr td:last-child span.ontime {
+    color: #5AB231;
+    background: #5AB23133;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .empInfo tbody tr td:last-child span.late,
+  .empInfo tbody tr td:nth-child(3) span.absent {
+    color: #E84B51;
+    background: #E84B5133;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .empInfo .pending {
+    background: #FFBB3733;
+    color: #FFBB37;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .empInfo td img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+  }
+  
+  .complete {
+    color: #5AB231;
+    background: #5AB23133;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .cancel {
+    color: #E84B51;
+    background: #E84B5133;
+    padding: 8px 13px;
+    border-radius: 20px;
+    border: 0;
+  }
+  
+  .empInfo tbody tr td span {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+  }
+  
+  /* Leave WFH early out lack time card css */
+
+  @media(max-width:1399px){
+    .imployees_info .nav.nav-tabs li button{
+      font-size: 14px;
+    }
+    .imployees_info .nav.nav-tabs li button{
+      padding: 20px 10px;
+    }
+    }
+    @media(max-width:1199px){
+      .imployees_info .nav.nav-tabs li button span{
+        width: 40px;
+        height: 40px;
+      }
+      .imployees_info .nav.nav-tabs li{
+        flex-grow: 0;
+      }
+      .imployees_info .nav.nav-tabs{
+        flex-wrap: nowrap;
+        white-space:nowrap;
+        overflow-x: scroll;
+      }
+      .empInfo thead tr th{
+        min-width: 150px;
+        font-size: 14px;
+      }
+      table.empInfo tbody tr td:nth-child(2) img {
+        width: 30px;
+        height: 30px;
+        margin-right: 7px;
+    }
+    table.empInfo tbody tr td:nth-child(2) span{
+      font-size: 14px;
+    }
+    table.empInfo tbody tr td:nth-child(2){
+      min-width: 200px;
+    }
+    }
+    @media(max-width:575px){
+      .tabing.nav.nav-tabs li{
+        flex-grow: 1;
+      }
+    .tabing.nav.nav-tabs .nav-link{
+      font-size: 11px;
+      padding: 8px 5px;
+      width: 100%;
+    }
+    .tabing.nav.nav-tabs .nav-link.active, .tabing.nav.nav-tabs .show>.nav-link{
+      font-size: 10px;
+    }
+    }
+    @media(max-width:575px){
+      .empInfo thead tr th{
+        min-width: 200px;
+        font-size: 14px;
+      }
+      .empInfo tbody tr td span{
+        font-size: 12px;
+      }
+      table.empInfo tbody tr td{
+        font-size: 12px;
+      }
+    }

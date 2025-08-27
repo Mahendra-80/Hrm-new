@@ -1,0 +1,105 @@
+
+/* Overview tab css */
+.nav.nav-tabs.tabing {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  padding: 7px;
+  border-radius: 50px;
+  margin-bottom: 0 !important;
+  width: max-content;
+}
+
+.tabing.nav.nav-tabs .nav-link {
+  width: 180px;
+  border-radius: 50px;
+  height: 50px;
+  color: rgba(164, 164, 164, 1);
+}
+
+.tabing.nav.nav-tabs .nav-link.active,
+.tabing.nav.nav-tabs .show>.nav-link {
+  background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%);
+  color: #fff;
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.imployees_info {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  border-radius: 30px;
+  margin-top: 30px;
+}
+
+.imployees_info .nav.nav-tabs {
+  border-bottom: 1px solid rgba(233, 233, 233, 1);
+  border-radius: 30px 30px 0 0;
+  overflow: hidden;
+}
+
+.imployees_info .nav.nav-tabs li {
+  flex-grow: 1
+}
+
+.imployees_info .nav.nav-tabs li button {
+  padding: 20px;
+  width: 100%;
+  font-family: Poppins;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  color: rgba(164, 164, 164, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.imployees_info .nav.nav-tabs li button span {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(233, 233, 233, 1);
+  border-radius: 50%;
+}
+
+.imployees_info .nav.nav-tabs li button.active {
+  border: 0;
+  color: rgba(16, 129, 233, 1);
+  font-weight: 600;
+  border-bottom: 3px solid rgba(16, 129, 233, 1);
+}
+
+.empInfo thead tr th {
+  background: rgba(242, 241, 244, 1);
+  padding: 15px 25px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  border: 0;
+}
+
+.empInfo thead tr th:first-child {
+  border-radius: 20px 0 0 0;
+}
+
+.empInfo thead tr th:last-child {
+  border-radius: 0 20px 0 0;
+}
+
+table.empInfo tbody tr td:nth-child(2) img {
+  width: 48px;
+  height: 48px;
+  margin-right: 10px;
+}
+
+table.empInfo tbody tr td {
+  padding: 15px 25px;
+  vertical-align: middle;
+}
+
+/* Overview tab css */

@@ -1,0 +1,266 @@
+/* Apply Leave css */
+.cardWrapper {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  padding: 20px;
+  border-radius: 30px;
+}
+
+.br30 {
+  border-radius: 30px;
+}
+
+.cardWrapper h5 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  color: rgba(13, 14, 15, 1);
+}
+
+.requestBanner img {
+  border-radius: 15px;
+  width: 100%;
+}
+
+.leaveDetailCards {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.detailCard {
+  background-color: #E9F8ED;
+  padding: 20px;
+  border-radius: 16px;
+  max-width: calc(33% - 10px);
+  width: 100%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 100px;
+  /* margin-top: 20px; */
+}
+
+.leaveDetailCards .detailCard:last-child {
+  max-width: calc(66% - 10px);
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-2) {
+  background: rgba(244, 227, 246, 1);
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-1) {
+  background: rgba(255, 248, 228, 1);
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-0) {
+  background: rgba(228, 243, 253, 1);
+}
+
+.leaveDetailCard span {
+  background: rgba(90, 178, 49, 0.2);
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: rgba(90, 178, 49, 1);
+  padding: 5px 20px;
+  border-radius: 18px;
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-2) span {
+  background: rgba(218, 108, 234, 0.2);
+  color: rgba(218, 108, 234, 1);
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-1) span {
+  color: rgba(255, 187, 55, 1);
+  background: rgba(255, 187, 55, 0.2);
+}
+
+.leaveDetailCards .detailCard:nth-child(4n-0) span {
+  background: rgba(48, 172, 255, 0.2);
+  color: rgba(48, 172, 255, 1);
+}
+.otherCards  .detailCard:last-child{
+  background: rgba(252, 228, 229, 1);
+}
+.otherCards  .detailCard:last-child span{
+  background: rgba(232, 75, 81, 0.2);
+  color: rgba(232, 75, 81, 1);
+}
+.otherCards  .detailCard:nth-child(2){
+  background: rgba(255, 248, 228, 1);
+}
+.otherCards  .detailCard:nth-child(2) span{
+  background: rgba(255, 187, 55, 0.2);
+  color: rgba(255, 187, 55, 1);
+}
+.leaveDetailCard p {
+  margin-bottom: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: rgba(164, 164, 164, 1);
+  margin-bottom: 0;
+}
+
+.requestDetails {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.requestFrom label {
+  display: flex;
+  align-items: start;
+}
+
+.requestFrom label span {
+  height: 16px;
+  margin-left: 5px;
+  color: rgba(232, 75, 81, 1);
+}
+
+.leaveDetailCards {
+  margin-top: 25px;
+}
+
+.detailCards .detailCard {
+  flex-direction: row;
+  width: 100%;
+  max-width: 100% !important;
+  align-items: center;
+}
+
+.detailCards .detailCard p {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  color: rgba(13, 14, 15, 1);
+}
+.form-floating{
+  position: relative;
+}
+.form-floating i{
+  position: absolute;
+  right: 15px;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  height: fit-content;
+  color: rgba(164, 164, 164, 1);
+  pointer-events: none;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  background: transparent;
+  bottom: 0;
+  color: transparent;
+  cursor: pointer;
+  height: auto;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: auto;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator {
+  background: transparent;
+  bottom: 0;
+  color: transparent;
+  cursor: pointer;
+  height: auto;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: auto;
+}
+
+input[type="time"] {
+  position: relative;
+  padding-right: 30px; /* Adjust padding if needed */
+}
+
+input[type="time"]::-webkit-clear-button,
+input[type="time"]::-webkit-inner-spin-button {
+  display: none;
+}
+
+input[type="time"]:hover::-webkit-calendar-picker-indicator {
+  background: url('your-calendar-icon-url.svg') no-repeat center; /* Custom icon for time picker */
+  color: inherit;
+}
+  
+
+/* leave, wfh  css */
+@media (max-width:1399px){
+  .empImg img{
+    width: 140px;
+    height: 140px;
+  }
+  .emprofile {
+    margin-top: -60px;
+}
+.detailCard {
+  padding: 8px;
+}
+.leaveDetailCard p{
+  font-size: 14px;
+}
+.leaveDetailCard span{
+  font-size: 15px;
+  padding: 5px 14px;
+}
+}
+@media(max-width:1199px){
+  .empImg img {
+    width: 100px;
+    height: 100px;
+}
+.emprofile {
+  margin-top: -35px;
+}
+.emprofile .d-flex.align-items-end.gap-3.ps-4{
+ padding-left: .5rem !important; 
+ gap: 6px !important;
+}
+.detailCard{
+  max-width: calc(33% - 4px);
+}
+.leaveDetailCards {
+  gap: 7px !important;
+}
+.name.mb-4{
+  margin-bottom: .5rem !important;
+}
+.modalButton button{
+  padding: 10px 21px !important;
+  flex-grow: 1;
+  width: 100%;
+}
+.cardWrapper h5 {
+  font-size: 18px;
+}
+
+}
+@media(max-width:575px){
+  .leaveDetailCard p {
+    font-size: 12px;
+    line-height: normal;
+}
+.leaveDetailCard span {
+  font-size: 12px;
+  padding: 2px 10px;
+}
+.cardWrapper h5 {
+  font-size: 12px;
+}
+.comman_btn span{
+  display: none;
+}
+}

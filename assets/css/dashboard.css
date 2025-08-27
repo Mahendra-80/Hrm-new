@@ -1,0 +1,262 @@
+
+/* dashboard first row css */
+@media(min-width:1600px) and (max-width:1830px){
+    .swipe-right img {
+      transform: translateX(0px);
+      position: absolute;
+      right: 8px
+  }
+  .hrmActionBth {
+    gap: 6px;
+  }
+  .forgotButton,.brakeBtn{
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+  }
+  .checkIn-checkout img{
+    width: 40px;
+  }
+  .checkIn-checkout .fa-angles-right{
+    right: 15px;
+  }
+  .timer_with_shift{
+    height: 180px;
+  }
+  .circle ,.circle .bar{
+    width: 240px;
+    height: 240px;
+  }
+  .circle .bar::before{
+    width: 212px;
+    height: 212px;
+  }
+  }
+  @media(min-width:1400px) and (max-width: 1600px) {
+    .checkin_time {
+      padding: 10px 10px;
+    }
+  
+    .checkin_time p {
+      font-size: 14px;
+    }
+  
+    .checkin_time span {
+      font-size: 12px;
+      font-weight: 400;
+    }
+  
+    .circle .bar {
+      width: 200px;
+      height: 200px;
+    }
+  
+    .circle .bar::before {
+      width: 182px;
+      height: 182px;
+    }
+  
+    .circle {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      margin: auto;
+    }
+  
+    .timer_with_shift h2 {
+      font-size: 20px;
+      line-height: 20px;
+    }
+  
+    .timer_with_shift {
+      width: 190px;
+      height: 146px;
+    }
+  
+    .timer_with_shift p {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+  
+    .timer_with_shift img {
+      width: 20px;
+    }
+    .forgotButton,.brakeBtn{
+      width: 50px;
+      height: 50px;
+    }
+    .checkIn-checkout .button-text, .checkIn-checkout .checkout-text {
+      left: -5px;
+      font-size: 12px;
+  }
+    .swipe-right img {
+      transform: translateX(0px);
+      position: absolute;
+      right: 8px;
+    }
+    .checkIn-checkout .checkout-text {
+      left: 0;
+      right: -3px;
+    }
+    .forgotButton img, .brakeBtn img {
+      width: 20px;
+      height: 20px;
+  }
+  .checkIn-checkout{
+    height: 50px;
+  }
+  .swipe_card button{
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .checkIn-checkout .fa-angles-right{
+    right: 11px;
+  }
+  .hrmActionBth{
+    gap: 3px;
+  }
+  .meeting_name h6{
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .meeting_list li p{
+    font-size: 14px;
+  }
+  }
+  @media(max-width:1399px){
+    
+    .checkin_time span {
+      font-size: 14px;
+  }
+  .circle .bar{
+    width: 260px;
+    height: 260px;
+  }
+  .circle .bar::before {
+    width: 235px;
+    height: 235px;
+  }
+  .timer_with_shift {
+    top: 0;
+    width: 200px;
+    height: 190px;
+  }
+  
+  .celebration_text h2{
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .celebration h4, .hireSlider h4{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+  }
+  .celebration p, .hireSlider p {
+    font-size: 20px;
+    line-height: 29px;
+  }
+  }
+  @media(max-width:1199px){
+    .forgotButton, .brakeBtn{
+      width: 40px;
+      height: 40px;
+    }
+    .checkin_time span {
+      font-size: 14px;
+  }
+  .circle .bar {
+    width: 240px;
+    height: 240px;
+  }
+  .circle .bar::before{
+    width: 213px;
+      height: 213px;
+  }
+  .timer_with_shift{
+    top: -10px;
+    width: 200px;
+    height: 160px;
+  }
+  .swiper {
+    width: 250px;
+    /* height: 300px; */
+    text-align: center;
+  }
+  .celebration_text h2{
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .celebration h4, .hireSlider h4{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+  }
+  .celebration p, .hireSlider p {
+    font-size: 20px;
+    line-height: 29px;
+  }
+  }
+  @media(max-width:767px){
+    .position-relative.h-100{
+      height: 500px !important;
+    }
+    .regular_card, .overTime_card {
+      height: 500px;
+      position: relative;
+    }
+    .regular_card.show_checkin{
+      display: none;
+    }
+    .overTime_card{
+      display: none;
+    }
+    .overTime_card.show_ot{
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+  /* dashboard first row css */
+  
+  
+  /* dashboard second row */
+  @media(min-width:1400px) and (max-width: 1600px) {
+    .card .card-body h6 {
+      font-size: 14px;
+  }
+  }
+  @media(max-width:1399px){
+  h6 {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+  }
+  .card .card-body> div{
+    align-items: start !important;
+  }
+  .card-body{
+    padding: 12px 0;
+  }
+  .applyBtn {
+    font-size: 15px;
+    width: 70px;
+  }
+  .report_stats li span:first-child{
+    font-size: 14px;
+  }
+  
+  }
+  @media(max-width:1199px){
+  h6 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .card-body{
+    padding: 12px 0;
+  }
+  .timer_with_shift h2 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 26px;
+  }
+  }
+  /* dashboard second row */

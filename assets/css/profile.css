@@ -1,0 +1,135 @@
+
+/* profile tab css start */
+.cover_img img {
+  border-radius: 30px;
+  width: 100%;
+}
+
+.empImg img {
+  border: 6px solid rgba(255, 255, 255, 1);
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn.btn-white {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(233, 233, 233, 1);
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+.emprofile {
+  margin-top: -100px;
+}
+
+.emprofile h4 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  color: rgba(13, 14, 15, 1);
+}
+
+.profileInfoCard {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(242, 241, 244, 1);
+  padding: 20px;
+  border-radius: 30px;
+  height: 100%;
+}
+
+.profileInfoCard ul {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.profileInfoCard ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.profileInfoCard ul li:first-child {
+  padding-top: 0;
+}
+
+.profileInfoCard ul li:last-child {
+  padding-bottom: 0;
+}
+
+.profileInfoCard ul li span {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: rgba(13, 14, 15, 1);
+}
+
+.profileInfoCard ul li span:first-child {
+  color: rgba(164, 164, 164, 1);
+}
+/* profile tab css end */
+/* Profile css */
+@media(max-width:1399px){
+  .cover_img img {
+    height: 100%;
+    min-height: 200px;
+}
+  .profileInfoCard ul li span {
+    font-size: 12px;
+    font-weight: 600;
+}
+.main_content h4 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 20px;
+}
+.emp_profile_block .row.mt-5.gy-4{
+  margin-top: 1.5rem !important;
+}
+}
+@media(max-width:767px){
+  .empImg img{
+    width: 100px;
+    height: 100px;
+  }
+  .emprofile div.d-flex.align-items-end.gap-3.ps-5{
+    padding-left: 1rem !important;
+  }
+  .empImg{
+    padding-left: 0rem !important;
+  }
+  .emprofile {
+    margin-top: -57px;
+}
+.btn.btn-white {
+  padding: 10px 10px;
+  font-size: 12px;
+}
+.name.mb-4,.profileRight {
+  margin-bottom: 0rem !important;
+}
+.main_content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 17px;
+}
+.name  span{
+  font-size: 14px;
+}
+}
+@media(max-width:575px){
+  .emprofile {
+    margin-top: -50px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.profileRight{
+  width: 100%;
+}
+.profileRight button{
+  flex-grow: 1;
+}
+}
+/* Profile css */

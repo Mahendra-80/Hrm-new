@@ -1,0 +1,267 @@
+.header {
+    border-bottom: 0;
+}
+.header {
+    padding: 20px 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+dashboard_left_block {
+    border: 0;
+    padding: 10px 20px 10px 10px;
+  }
+  
+  .notificatons a {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(242, 241, 244, 1);
+    border-radius: 50%;
+  }
+  
+  .notificatons a:before,
+  .menu_bar ul .nav-item-main.active:after {
+    display: none;
+  }
+  
+  .profile_img {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(0deg, #FD7878 0%, #FEF288 117%);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+  }
+  
+  .profile_img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  }
+  
+  .employeeName h4 {
+    font-family: Poppins;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36px;
+  }
+  
+  .employeeName h4 span {
+    font-weight: 400;
+  }
+  
+  .employeeName p {
+    font-family: Poppins;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: rgba(164, 164, 164, 1);
+    margin-bottom: 0;
+  }
+  
+  .header_tabing .nav.nav-pills,
+  .wishes_card .nav.nav-pills {
+    background: rgba(242, 241, 244, 1);
+    padding: 7px;
+    border-radius: 50px;
+    margin-bottom: 0 !important;
+  }
+  
+  .header_tabing .nav-pills .nav-link,
+  .wishes_card .nav-pills .nav-link {
+    width: 140px;
+    border-radius: 50px;
+    height: 50px;
+    color: rgba(164, 164, 164, 1);
+  }
+  
+  .wishes_card .nav-pills li {
+    width: calc(50% - 10px);
+    flex-grow: 1;
+  }
+  
+  .wishes_card .nav-pills .nav-link {
+    width: 100%;
+  }
+  
+  .header_tabing .nav-pills .nav-link.active,
+  .header_tabing .nav-pills .show>.nav-link,
+  .wishes_card .nav-pills .nav-link.active,
+  .wishes_card .nav-pills .show>.nav-link {
+    background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%);
+    color: #fff;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+  }
+  .main_content {
+    background: linear-gradient(180deg, #F2F1F4 0%, #FFFFFF 100%);
+    border-radius: 40px 0 0 0;
+  }
+  
+  /* header css end */
+
+/* header css */
+@media(max-width:1399px){
+    .header_tabing .nav-pills .nav-link{
+      width: 110px;
+  }
+    .header{
+      padding: 20px 15px;
+    }
+    .employeeName h4 {
+      font-size: 16px;
+      line-height: 26px;
+  }
+  .header_tabing .nav-pills .nav-link.active, .header_tabing .nav-pills .show>.nav-link{
+    font-size: 14px;
+  }
+  .notificatons a{
+    width: 50px;
+      height: 50px;
+  }
+  .notificatons {
+    margin-right: .5rem !important;
+  }
+  }
+  @media(max-width:1199px){
+    .header{
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+  .header_tabing{
+    order: 3;
+    width: 100%;
+  }
+  .header_tabing .nav.nav-pills li{
+    flex-grow: 1;
+  }
+  .header_tabing .nav-pills .nav-link{
+    width: 100%
+  }
+  .emp_dash {
+    height: calc(100vh - 180px);
+  }
+  }
+  @media(max-width:991px){
+    .openMenu {
+      background: rgba(242, 241, 244, 1);
+      width: 50px;
+      height: 50px;
+      color: #fff;
+      font-size: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+  .emplpoyee_name {
+    gap: 8px;
+  }
+  }
+  @media(max-width:767px){
+    .emp__name{
+      font-size: 12px;
+      line-height: 15px;
+    }
+    .profile_img{
+      width: 45px;
+      height: 45px;
+    }
+    .employeeName h4 span {
+      font-weight: 400;
+      font-size: 14px;
+  }
+    .employeeName h4 span:last-child{
+      font-size: 16px;
+      line-height: 26px;
+  }
+  }
+  @media(max-width:575px){
+    .emp_detail {
+      display: block !important;
+    }
+    .emplpoyee_name {
+      align-items: center !important;
+      gap: 5px;
+    }
+    .employeeName h4 {
+      margin-bottom: 0px !important;
+      display: flex;
+      flex-direction: column;
+  }
+  .header_tabing {
+    order: 3;
+    width: 100%;
+  }
+  .header {
+    gap: 10px 9px;
+  }
+  .employeeName h4 {
+    font-weight: 600;
+    line-height: 20px;
+  }
+  .employeeName h4 span {
+    line-height: 15px;
+  }
+  .notificatons {
+    margin-right: 0rem !important;
+  }
+  .header_tabing .nav-pills .nav-link {
+    width: 94%;
+    font-size: 12px;
+  }
+  .header_tabing .nav-pills .nav-link.active, .header_tabing .nav-pills .show>.nav-link {
+    font-size: 12px;
+  }
+  p, span, .title {
+    font-size: 16px;
+  }
+  .header_tabing .nav-pills .nav-link, .wishes_card .nav-pills .nav-link{
+    height: 40px;
+  }
+  .employeeName p{
+    display: none;
+  }
+  .employeeName h4 span:last-child{
+    display: none;
+  }
+  .profile_img{
+    display: none;
+  }
+  .name_degination{
+    display: block;
+  }
+  .emp__name {
+    font-size: 16px;
+    line-height: 15px;
+    font-weight: 600;
+  }
+  .emp__name span{
+    display: none;
+  }
+  .employee_degination{
+    flex-direction: row-reverse;
+    gap: 10px;
+  }
+  .quote.d-none{
+    display: block !important;
+    text-align: center;
+    width: 100%;
+  }
+  .quote.d-none p{
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;  
+    text-align: center;
+  }
+  }
+  /* header css */

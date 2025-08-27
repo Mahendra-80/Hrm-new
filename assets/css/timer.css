@@ -1,0 +1,328 @@
+
+.regular_card{
+    background: url(../images/regular_bg.png) no-repeat;
+    padding: 15px;
+    border-radius: 30px;
+    height: 100%;
+    left: 0;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .overTime_card{
+    background: url(../images/overtime-bg.png);
+    padding: 15px;
+    border-radius: 30px;
+    background-size: cover; 
+    position: absolute; 
+    left: -100%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    opacity: 0;
+    transition: all ease-in-out .5s;
+    pointer-events: none;
+  }
+  .regular_card, .overTime_card {
+    position: absolute;
+    width: 100%;
+    height: 100%; /* Ensure both cards have the same height */
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  }
+  .regular_card {
+    transform: translateX(0); /* Start in place */
+    opacity: 1; /* Fully visible */
+  }
+  .regular_card.show_checkin {
+    transform: translateX(-100%); /* Slide out to the left */
+    opacity: 0; /* Fade out */
+    pointer-events: none;
+  }
+  .overTime_card {
+    transform: translateX(100%); /* Start off-screen to the right */
+    opacity: 0; /* Hidden initially */
+  }
+  .overTime_card.show_ot {
+    transform: translateX(0); /* Slide in */
+    opacity: 1; /* Fade in */
+    pointer-events: visible;
+  }
+  .overTime_card.show_ot{
+    position: relative;
+    opacity: 1;
+    left: 0;
+    transition: all ease-in-out .5s;
+  }
+  .circle .bar{
+    width: 260px;
+    height: 260px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    position: relative;
+  }
+  
+  .circle {
+    position: relative;
+    width: 260px;
+      height: 260px;
+      margin: auto;
+   
+  }
+  .timer_with_shift{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    z-index: 100;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .timer_with_shift h2{
+    font-family: Poppins;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 30px;
+    margin-bottom: 0;
+  }
+  .timer_with_shift p{
+    margin-bottom: 0;
+  }
+  .circle .bar::before {
+    content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 232px;
+      height: 232px;
+      border-radius: 50%;
+      z-index:0;
+      right: 0;
+      bottom: 0;
+      margin: auto;
+      border-radius: 50%;
+      background: url(../images/clockline.png) no-repeat;
+      background-size: 100% 100%;
+  }
+  .checkin_time{
+    border: 2px solid rgba(255, 255, 255, 1);
+    padding: 10px 20px;
+    border-radius: 20px;
+  }
+  .checkin_time p{
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  color: rgba(13, 14, 15, 1);
+  margin-bottom: 0;
+  }
+  .checkin_time span{
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    text-align: center;
+    color: rgba(13, 14, 15, 1);  
+  }
+  .forgotButton{
+    background: linear-gradient(281.77deg, #E84B51 34.45%, #FFA8BD 90.29%);
+    border: 2px solid rgba(255, 255, 255, 1);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .forgotButton img,.brakeBtn img{
+    width: 28px;
+    height: 28px;
+  }
+  .hrmActionBth{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brakeBtn{
+    background: linear-gradient(281.77deg, #FF7400 34.45%, #FFC17C 90.29%);
+    border: 2px solid rgba(255, 255, 255, 1);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .checkIn-checkout{
+    background: linear-gradient(281.77deg, #1081EA 34.45%, #43C7FF 90.29%);
+    border: 2px solid rgba(255, 255, 255, 1);
+    border-radius: 30px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    height: 60px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s ease;
+  }
+  .checkIn-checkout.swipe-right{
+    background: linear-gradient(281.77deg, #E84B51 34.45%, #FFA8BD 90.29%);
+  }
+  
+  .checkIn-checkout img {
+    transition: transform 0.5s ease;
+    position: relative;
+  }
+  
+  .checkIn-checkout .button-text, .checkIn-checkout .checkout-text {
+    transition: opacity 0.5s ease;
+    margin-left: 10px;
+    position: absolute;
+    left: 10px;
+    right: 0;
+    margin: auto;
+    width: max-content;
+    color: #fff;
+  }
+  .checkIn-checkout .checkout-text{
+    left:0;
+    right: 20px;
+  }
+  
+  .checkIn-checkout .fa-angles-left {
+    position: absolute;
+    left: 14px;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    opacity: 0; 
+    color: #fff;
+  }
+  
+  .checkIn-checkout .fa-angles-right {
+    position: absolute;
+    right: 25px;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    opacity: 1;
+    color: #fff;
+  }
+  
+  .swipe-right img {
+    transform: translateX(120px); 
+  }
+  
+  .swipe-right .button-text {
+    opacity: 0; 
+  }
+  
+  .swipe-right .checkout-text {
+    opacity: 1;
+  }
+  
+  .swipe-right .fa-angles-right {
+    opacity: 0; 
+    transform: translateX(50px);
+  }
+  
+  .swipe-right .fa-angles-left {
+    opacity: 1; 
+    transform: translateX(0);
+  }
+  
+  .swipe-left img {
+    transform: translateX(0); 
+  }
+  
+  .swipe-left .button-text {
+    opacity: 1; 
+  }
+  
+  .swipe-left .checkout-text {
+    opacity: 0;
+  }
+  
+  .swipe-left .fa-angles-right {
+    opacity: 1; 
+    transform: translateX(0); 
+  }
+  
+  .swipe-left .fa-angles-left {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  
+  
+  .checkout-text {
+    opacity: 0;
+  }
+  .celebration_text h2{
+    font-family: Poppins;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 38px;
+  letter-spacing: 0.12em;
+  color: #000;
+  }
+  .celebration_text p{
+    font-family: Poppins;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0.16em;
+  color: rgba(13, 14, 15, 1);
+  }
+  .celebration_card {
+    position: relative;
+    height: 100%;
+  }
+  .celebration_card  img{
+    position: absolute;
+    bottom: 10px;
+  }
+  .celebration_card.birthday_card  img{
+    position: absolute;
+    bottom: -5px;
+  }
+  
+  .swipe_card{
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .swipe_card button{
+    background: url(../images/swipe_bg.png) no-repeat;
+    background-size: cover;
+    border: 0;
+    background-position: center;
+    transform: translateY(0%) rotate(0deg);
+    writing-mode: vertical-lr;
+    padding: 10px 0px 10px 10px;
+    background-size: 100% 100%;
+  }
+  .swipe_regular.swipe_card button{
+    background: url(../images/swipe_regular_bg.png) no-repeat;
+    background-size: cover;
+    border: 0;
+    background-position: center;
+    transform: translateY(0%) rotate(0deg);
+    writing-mode: vertical-lr;
+    padding: 10px 0px 10px 10px;
+    background-size: 100% 100%;
+  }
+  
